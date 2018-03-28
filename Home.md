@@ -14,7 +14,7 @@
 
 * We can share with other people my favorite jogging course including picture of specific point.
 * We provide current distance time and velocity in exercise.
-* For health, we provide calorie consumption and concentration of fine dust
+* For health, we provide calories consumption and concentration of fine dust
 * Guide the running distance and the time with voice.
 
 ***
@@ -58,4 +58,4 @@
 * March 5th ~April 1st week : Make a presentation, Sketch an idea.
 * April 2~3nd week : Make and Specify the construction, Sketch the UI
 * April 4~May 3nd week: Design the UI, construct a database and network
-* May 4~June 2nd week: Modify the error , Final presentation, 
+* May 4~June 2nd week: Modify the error , Final presentation
