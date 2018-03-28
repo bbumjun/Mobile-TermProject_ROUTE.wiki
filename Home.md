@@ -13,8 +13,9 @@
 
 ## Key Feature
 
-* We can share with other people my favorite jogging course including picture of specific point .
-* We provide my route, time, consume calorie,running speed.
+* We can share with other people my favorite jogging course including picture of specific point.
+* We provide current distance time and velocity in exercise.
+* For health, we provide calorie consumption and concentration of fine dust
 * Guide the running distance and the time with voice.
 
 ***
