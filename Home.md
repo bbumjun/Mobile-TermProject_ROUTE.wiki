@@ -5,7 +5,7 @@
 
 ## Idea Motivation
 
-* We are always want to share our feeling
+* We are always want to share our feeling 
 * Sharing my route
 * We hope everyone running safe and convenient running
 
@@ -13,8 +13,42 @@
 
 ## Key Feature
 
-* We can share with other people my favorite jogging course.
+* We can share with other people my favorite jogging course including picture of specific point .
 * We provide my route, time, consume calorie,running speed.
 * Guide the running distance and the time with voice.
 
+***
+
+## Member Role
+
+* ## 박영준
+
+
+
+**Role:** Construct a database / Second proposal / construct a sharing network
+
+**E-mail Address:** marshmello37@naver.com 
+
+***  
+
+
+
+
+* ## 배범준
+
+
+**Role:** Follow the voice guide in relation to the information / middle proposal/ construct a sharing network
+
+**E-mail Address:** bumjun7928@naver.com  
+
+***
+
+* ## 이원찬
+
+
+**Role:** Design a user interface / Final proposal / construct a sharing network
+
+**E-mail Address:** chany219@naver.com 
+
+ 
 ***
