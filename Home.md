@@ -53,3 +53,10 @@
 
  
 ***
+
+## Timeline
+
+* March 5th ~April 1st week : Make a presentation, Sketch an idea.
+* April 2~3nd week : Make and Specify the construction, Sketch the UI
+* April 4~May 3nd week: Design the UI, construct a database and network
+* May 4~June 2nd week: Modify the error , Final presentation, 
