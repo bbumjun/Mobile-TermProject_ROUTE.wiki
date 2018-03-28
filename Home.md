@@ -5,9 +5,8 @@
 
 ## Idea Motivation
 
-* We are always want to share our feeling 
-* Sharing my route
-* We hope everyone running safe and convenient running
+* We want to add "safety and sharing" to existing exercise application
+
 
 ***
 
