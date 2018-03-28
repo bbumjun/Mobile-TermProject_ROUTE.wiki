@@ -11,3 +11,10 @@
 
 ***
 
+## Key Feature
+
+* We can share with other people my favorite jogging course.
+* We provide my route, time, consume calorie,running speed.
+* Guide the running distance and the time with voice.
+
+***
