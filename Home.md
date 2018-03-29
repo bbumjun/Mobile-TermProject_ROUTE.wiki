@@ -1,6 +1,5 @@
 ## Welcome to the Mobile-TermProject_ROUTE wiki!
-
-![20180328_214027](https://user-images.githubusercontent.com/29835255/38029586-2d851112-32d1-11e8-9eef-f8668ecc8222.png)
+<img width="517" alt="kakaotalk_20180329_144627110" src="https://user-images.githubusercontent.com/29835255/38072254-71bd69ee-3360-11e8-818c-26222043ca77.png">
 
 
 ## Idea Motivation
