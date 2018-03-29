@@ -15,6 +15,7 @@
 * We can share with other people my favorite jogging course including picture of specific point.
 * We provide current distance time and velocity in exercise.
 * For health, we provide calories consumption and concentration of fine dust
+* For safety, You can hear the loud sounds around you while listening to music.
 * Guide the running distance and the time with voice.
 
 ***
