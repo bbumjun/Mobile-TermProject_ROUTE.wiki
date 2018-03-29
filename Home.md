@@ -26,7 +26,7 @@
 
 
 
-**Role:** Construct a database / Second proposal / construct a sharing network
+**Role:** Construct a database / construct displaying of map based on GPS/ construct a sharing network
 
 **E-mail Address:** marshmello37@naver.com 
 
@@ -38,7 +38,7 @@
 * ## 배범준
 
 
-**Role:** Follow the voice guide in relation to the information / middle proposal/ construct a sharing network
+**Role:** Follow the voice guide in relation to the information / Second proposal/ construct a sharing network
 
 **E-mail Address:** bumjun7928@naver.com  
 
